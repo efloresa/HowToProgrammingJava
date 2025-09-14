@@ -1,0 +1,6 @@
+#Propiedades de ejemplo
+#Mon Nov 04 16:02:18 COT 2013
+URL=jdbc\:oracle\:thin\:@srvoracle.atm.com.ec\:1521\:ORCL
+PASSWD=hr
+DRIVER=oracle.jdbc.OracleDriver
+USER=hr
